@@ -55,8 +55,6 @@ After creating the date master table, establish the relationship between these t
    
 In our dashboard project, we are gonna create four different pages and implement navigation between all these four dashboard pages. The dashboard pages are Home, Order, Sales, and Customer View.
 
-# Author
-Dhanajay Kumar Sharma
 # Report Snapshot (Power BI DESKTOP & Python Code)
 
 **Python Code**
